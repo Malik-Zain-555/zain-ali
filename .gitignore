@@ -1,0 +1,5 @@
+# Kept on this PC only
+assets/photos/
+docs/
+.claude/
+node_modules/

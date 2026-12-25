@@ -85,6 +85,64 @@
   });
   addEventListener("popstate", () => goTo(location.hash.slice(1) || "main"));
 
+  // ---- The part of the page you are in colours the menu, the browser tab and the phone's address bar ----
+  const parts = $$("[data-color]").map((el) => ({ el, color: el.dataset.color, link: $(`.nav nav a[href="#${el.id}"]`) }));
+  const menu = $(".nav nav");
+  menu.append(document.createElement("i"));
+  const tabIcon = $('link[type="image/svg+xml"]');
+  const letter = $(".brand path").getAttribute("d");
+  let here = null;
+  function place() {
+    if (!here?.link) return;
+    menu.style.setProperty("--x", `${here.link.offsetLeft}px`);
+    menu.style.setProperty("--w", `${here.link.offsetWidth}px`);
+  }
+  function locate() {
+    const now = parts.filter((p) => p.el.getBoundingClientRect().top < innerHeight / 2).pop() || parts[0];
+    if (now === here) return;
+    here?.link?.removeAttribute("aria-current");
+    here = now;
+    // The black parts wear the default orange.
+    const black = now.color === "#000000";
+    const color = black ? "#ff3b1d" : now.color;
+    const ink = !black && now.el.matches(".light") ? "#ffffff" : "#0d0b0c";
+    document.documentElement.style.setProperty("--here", color);
+    document.documentElement.style.setProperty("--here-ink", ink);
+    $('meta[name="theme-color"]').content = now.color;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><rect width="16" height="16" rx="3" fill="${color}"/><path d="${letter}" fill="${ink}"/></svg>`;
+    tabIcon.href = `data:image/svg+xml,${encodeURIComponent(svg)}`;
+    now.link?.setAttribute("aria-current", "true");
+    menu.classList.toggle("on", !!now.link);
+    place();
+  }
+  ScrollTrigger.create({ start: 0, end: "max", onUpdate: locate, onRefresh: () => { locate(); place(); } });
+  locate();
+
+  // ---- The block that says what a picture opens ----
+  if (!still && matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    const tag = Object.assign(document.createElement("div"), { className: "tag" });
+    tag.setAttribute("aria-hidden", "true");
+    document.body.append(tag);
+    gsap.set(tag, { xPercent: -50, yPercent: -50, scale: 0 });
+    const x = gsap.quickTo(tag, "x", { duration: 0.45, ease: "power3" });
+    const y = gsap.quickTo(tag, "y", { duration: 0.45, ease: "power3" });
+    const lean = gsap.quickTo(tag, "rotation", { duration: 0.5, ease: "power3" });
+    let over = null;
+    const show = (a) => {
+      if (a === over) return;
+      over = a;
+      if (a) tag.textContent = a.getAttribute("aria-label");
+      gsap.to(tag, { scale: a ? 1 : 0, duration: a ? 0.6 : 0.25, ease: a ? "back.out(2)" : "power2.in", overwrite: "auto" });
+    };
+    addEventListener("pointermove", (e) => {
+      x(e.clientX);
+      y(e.clientY);
+      lean(gsap.utils.clamp(-14, 14, e.movementX * 0.8));
+    });
+    document.addEventListener("pointerover", (e) => show(e.target.closest("a.shot[aria-label]")));
+    document.documentElement.addEventListener("pointerleave", () => show(null));
+  }
+
   // ---- The frog ----
   $(".hop").onclick = () => {
     if (!blocks || still) return;

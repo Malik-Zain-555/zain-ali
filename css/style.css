@@ -48,10 +48,19 @@ article p { max-width: 54ch; }
 .tile { pointer-events: auto; display: flex; align-items: center; justify-content: center; min-width: 48px; height: 48px; border: 0; border-radius: 10px; background: #17161a; color: #fff; text-decoration: none; box-shadow: inset 0 0 0 1px #ffffff24; transition: background 0.2s, color 0.2s, translate 0.2s; }
 a.tile:hover, button.tile:hover { background: #fff; color: #000; translate: 0 -3px; }
 .tile svg { width: 22px; height: 22px; }
-.brand { padding-inline: 18px; margin-right: auto; font: 800 1.15em Anybody, sans-serif; letter-spacing: -0.02em; }
-.nav nav { padding-inline: 8px; }
+.brand { gap: 12px; padding-inline: 0 18px; margin-right: auto; overflow: clip; font: 800 1.15em Anybody, sans-serif; letter-spacing: -0.02em; }
+/* The Z of blocks and the menu marker take the colour of the part you are in */
+.brand svg { width: 48px; height: 100%; padding: 6px; fill: var(--here-ink, #0d0b0c); background: var(--here, var(--hot)); transition: background 0.5s, fill 0.5s; }
+.nav nav { position: relative; padding-inline: 8px; }
+.nav nav i { position: absolute; left: 0; top: 6px; bottom: 6px; width: var(--w, 0); translate: var(--x, 0) 0; border-radius: 7px; background: var(--here); opacity: 0; transition: translate 0.55s cubic-bezier(0.2, 0.9, 0.2, 1), width 0.55s cubic-bezier(0.2, 0.9, 0.2, 1), background 0.5s, opacity 0.3s; }
+.nav nav.on i { opacity: 1; }
+.nav nav a { position: relative; z-index: 1; transition: color 0.3s; }
+.nav nav a[aria-current] { color: var(--here-ink); }
 .nav nav a { padding: 10px 12px; font-size: 0.9em; font-weight: 500; text-decoration: none; border-radius: 7px; }
 .nav nav a:hover { background: #fff; color: #000; }
+
+/* A block that follows the pointer over a picture you can open */
+.tag { position: fixed; z-index: 30; left: 0; top: 0; padding: 13px 20px; border-radius: 10px; background: var(--here, var(--hot)); color: var(--here-ink, #0d0b0c); font: 800 1.05em Anybody, sans-serif; white-space: nowrap; pointer-events: none; }
 
 /* The 3D stage stands still behind the page; coloured sheets slide over it */
 .stage { position: fixed; inset: 0; height: 100lvh; background: #000; }
@@ -263,7 +272,7 @@ dialog::backdrop { background: #000000b8; }
   footer .hold { min-height: 100svh; }
   .mail { font-size: 7.2vw; }
 }
-@media (max-width: 420px) { .tile { min-width: 44px; height: 44px; } .brand { padding-inline: 14px; } }
+@media (max-width: 420px) { .tile { min-width: 44px; height: 44px; } .brand { padding-inline: 0 14px; gap: 10px; } .brand svg { width: 44px; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .scene { height: 130svh; }

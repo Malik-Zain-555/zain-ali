@@ -118,7 +118,7 @@ dd { margin: 0; color: #c9c7cb; }
 
 .duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px clamp(24px, 4vw, 72px); }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(20px, 2.6vw, 44px); }
-.trio img { aspect-ratio: 4 / 3; object-fit: contain; padding: 16px; margin-bottom: 20px; background: #fff; border-radius: 14px; }
+.trio img { object-fit: contain; padding: 16px; margin-bottom: 20px; background: #fff; border-radius: 14px; }
 .sub { margin: var(--space) 0 48px; max-width: 14ch; }
 .crop { overflow: hidden; border-radius: 14px; aspect-ratio: 5 / 4; margin-bottom: 30px; }
 #resume .bars { aspect-ratio: 5 / 4; margin-bottom: 30px; padding: clamp(18px, 2.4vw, 40px); display: grid; grid-template-columns: 1fr 1fr; gap: 14px; background: #fff; border-radius: 14px; }
@@ -217,6 +217,7 @@ dialog::backdrop { background: #000000b8; }
 .launcher .none:not(:empty) { padding: 4px 22px 22px; }
 
 @media (min-width: 901px) {
+  .trio img { aspect-ratio: 4 / 3; }
   .rail { height: 100vh; min-height: 600px; }
   .track { display: flex; width: max-content; height: 100%; }
   .app { width: 100vw; height: 100%; padding: 84px var(--gap) 5vh; perspective: 1500px; overflow: clip; }
@@ -254,7 +255,6 @@ dialog::backdrop { background: #000000b8; }
   .second { margin-top: 14px; }
   #resume .bars { min-height: 320px; aspect-ratio: auto; }
   .quiz { min-height: 0; }
-  .trio img { aspect-ratio: auto; }
   .phone { border-width: 8px; border-radius: 36px; margin-inline: -8px; padding-top: 14px; }
   .games { height: auto; min-height: 150svh; }
   .games .hold { position: relative; height: auto; justify-content: flex-start; padding-top: 54svh; }

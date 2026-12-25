@@ -120,7 +120,7 @@
       // Websites pile up, each one sinking back as the next lands on it.
       const cards = $$(".card");
       cards.slice(0, -1).forEach((c, i) =>
-        gsap.to(c.querySelector(".in"), { scale: 0.86, rotationX: -8, filter: "brightness(0.55)", ease: "none", scrollTrigger: { trigger: cards[i + 1], start: "top bottom", end: "top top", scrub: true } }));
+        gsap.to(c.querySelector(".in"), { scale: 0.86, rotationX: -8, ease: "none", scrollTrigger: { trigger: cards[i + 1], start: "top bottom", end: "top top", scrub: true } }));
       return () => (rail = null);
     });
 

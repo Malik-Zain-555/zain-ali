@@ -116,4 +116,35 @@
       open();
     }
   });
+
+  // ---- Email ----
+  // Phones open their mail app. On a computer that often does nothing, so offer every way there.
+  const write = $("write");
+  const copy = write.querySelector(".copy");
+  const status = write.querySelector("[role=status]");
+  const address = write.querySelector(".address").textContent;
+  for (const a of document.querySelectorAll('a[href^="mailto:"]:not(.app-mail)'))
+    a.addEventListener("click", (e) => {
+      if (matchMedia("(pointer: coarse)").matches) return;
+      e.preventDefault();
+      copy.textContent = "Copy address";
+      status.textContent = "";
+      write.showModal();
+    });
+  copy.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(address);
+      copy.textContent = status.textContent = "Copied";
+    } catch {
+      // Not allowed to copy: select it, so Ctrl C works.
+      getSelection().selectAllChildren(write.querySelector(".address"));
+      copy.textContent = status.textContent = "Press Ctrl C";
+    }
+  };
+  write.querySelector(".shut").onclick = () => write.close();
+  write.onclick = (e) => {
+    if (e.target !== write) return;
+    const r = write.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) write.close();
+  };
 })();

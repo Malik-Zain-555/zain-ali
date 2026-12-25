@@ -225,6 +225,12 @@ dialog::backdrop { background: #000000b8; }
 .launcher li[aria-selected="true"] span { color: #0d0b0c; }
 .launcher .none:not(:empty) { padding: 4px 22px 22px; }
 
+/* Email */
+#write { width: min(620px, calc(100vw - 28px)); margin: auto; padding: clamp(24px, 4vw, 40px); }
+#write h2 { font-size: clamp(38px, 6vw, 64px); padding-right: 60px; }
+.address { margin-top: 0.7em; font-size: clamp(18px, 2vw, 24px); font-weight: 600; overflow-wrap: anywhere; user-select: all; }
+.shut { position: absolute; right: 16px; top: 16px; }
+
 @media (min-width: 901px) {
   .trio img { aspect-ratio: 4 / 3; }
   .rail { height: 100vh; min-height: 600px; }

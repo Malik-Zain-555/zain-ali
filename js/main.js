@@ -14,7 +14,7 @@
   // Repos that already have a place on this page: the launcher goes there, not to GitHub.
   const HERE = {
     "sahi-daam-fair-price-detector": "#sahi-daam", fake_news_style_detector: "#fake-news", "churn-prediction-pipeline": "#churn", "resume-category-classifier": "#resume",
-    "EDA-Heart_Disease": "#heart", "EDA-Titanic": "#titanic", "Vgsales-Exploratory-Analysis": "#vgsales", kinoro: "#kinoro", swoop: "#swoop", halka: "#halka",
+    "EDA-Heart_Disease": "#heart", "EDA-Titanic": "#titanic", "Vgsales-Exploratory-Analysis": "#vgsales", kinoro: "#kinoro", swoop: "#swoop", halka: "#halka", tombolo: "#tombolo", "Chakkar-Game": "#chakkar",
     "Ochi-website-Clone": "#ochi", "WeThinkElastic-Clone": "#wethinkelastic", "Grid-ScrollAnimation-using-Lenis": "#lenis", twogood_website_clone: "#twogood", Zylo: "#zylo",
     "Habit-Tracker": "#habstreak", Everything: "#everything", "GP-Project": "#gp-project", "Unity-Essentials": "#unity-essentials", MUDABBIR: "#mudabbir",
     SecureStego: "#securestego", "Riphah-DDB_ADBMS-Project": "#cluster", Zocker: "#zocker", LMS: "#lms", RestaurantManagementSystem: "#restaurant",
@@ -25,13 +25,14 @@
     { name: "Apps I invented", kind: "Skill", href: "#apps", words: "rust desktop windows tools ideas" },
     { name: "Frontend, backend, full stack", kind: "Skill", href: "#web", words: "web websites react node express mysql gsap css javascript developer" },
     { name: "Mobile apps", kind: "Skill", href: "#mobile", words: "flutter dart android phone play store developer" },
-    { name: "Games in Unity", kind: "Skill", href: "#games", words: "c# game development 2d 3d" },
+    { name: "Games in Godot and Unity", kind: "Skill", href: "#games", words: "c# c++ game development 2d 3d" },
     { name: "University work", kind: "Skill", href: "#uni", words: "riphah courses semester fyp" },
     { name: "Built with AI", kind: "Skill", href: "#with-ai", words: "vibe coding" },
     { name: "Contact Zain", kind: "Contact", href: "#contact", words: "email linkedin github hire job reach" },
   ];
   const EXTRA = [
     { name: "Peregrine", kind: "Rust", href: "#peregrine", words: "launcher search rust app" },
+    { name: "CompHawk", kind: "AI skill", href: "#comphawk", words: "agent skill property homes prices overpriced python agensi" },
     { name: "Blipwire", kind: "Next.js", href: "#blipwire", words: "news gemini ai supabase web" },
     { name: "Plume", kind: "Rust", href: "#plume", words: "notes files rust app" },
   ];

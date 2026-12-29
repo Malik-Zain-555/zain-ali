@@ -56,7 +56,7 @@
     <li><a href="#apps">Desktop apps in Rust</a></li>
     <li><a href="#web">Frontend, backend, full stack</a></li>
     <li><a href="#mobile">Mobile apps</a></li>
-    <li><a href="#games">Games in Unity</a></li>
+    <li><a href="#games">Games in Godot and Unity</a></li>
   </ul>
   <h1 aria-label="Zain Ali"><span aria-hidden="true" class="word"><i>Z</i><i>a</i><i>i</i><i>n</i></span><span aria-hidden="true" class="word"><i>A</i><i>l</i><i>i</i></span></h1>
 </section>
@@ -73,7 +73,17 @@
   </div>
 </section>
 
-<section class="scene dark " id="ai" data-shape="network" data-color="#ff3b1d" data-joins style="--world:#ff3b1d">
+<section class="sheet fresh light" id="new">
+  <h2>New in December 2026</h2>
+  <ul>
+    <li><a href="#tombolo"><b>Tombolo</b><span>A dynamic island for Windows. First public version.</span><img style="max-width:200px" loading="lazy" src="assets/shots/tombolo-pill.webp" width="200" height="65" alt="Tombolo as a small black pill with the time and a green ring"></a></li>
+    <li><a href="#chakkar"><b>Chakkar</b><span>An open-world crime game that starts in Chakwal.</span><img loading="lazy" src="assets/shots/chakkar.webp" width="1600" height="900" alt="Chakkar: a red car on a snowy road in Hunza"></a></li>
+    <li><a href="#peregrine"><b>Peregrine</b><span>My launcher is public now, with a new look. Free to download.</span><img loading="lazy" src="assets/shots/peregrine-bar.webp" width="713" height="106" alt="Peregrine's search field with four round buttons"></a></li>
+    <li><a href="#comphawk"><b>CompHawk</b><span>A skill for AI agents that finds overpriced homes, in any city.</span><img loading="lazy" src="assets/shots/comphawk.webp" width="1200" height="470" alt="A CompHawk report on sample homes: 22 possible deals, 23 overpriced"></a></li>
+  </ul>
+</section>
+
+<section class="scene dark " id="ai" data-shape="network" data-color="#ff3b1d" style="--world:#ff3b1d">
   <div class="hold">
     <h2>I train models, then find out where they're wrong</h2>
     <p class="say">My main focus. A good score isn't enough for me: I want to know what the model learned, and when not to trust it.</p>
@@ -88,6 +98,11 @@
       <p class="limit"><b>Its limits.</b> It's off by 16% on average, and it learned from asking prices, not from what homes sold for.</p>
       <p class="links"><a href="https://github.com/Malik-Zain-555/sahi-daam-fair-price-detector">Code and data</a></p>
       <figure class="tilt"><img loading="lazy" src="assets/shots/sahi-daam.webp" width="958" height="915" alt="The Sahi Daam app calling a 10 marla house in B-17 underpriced by 20.2%"></figure>
+      <div id="comphawk">
+        <h4>Now AI agents can use it too</h4>
+        <p>I packed the price check as a free skill that works offline. Then I made CompHawk for any city: give it a list of homes, and it marks the possible deals, the overpriced ones, and prices that look like mistakes.</p>
+        <p class="links"><a href="https://www.agensi.io/skills/islamabad-fair-price">Get the free skill</a><a href="https://www.agensi.io/skills/comphawk-property-deal-finder">CompHawk on Agensi</a></p>
+      </div>
     </div>
     <form class="demo" id="price">
         <div class="fields">
@@ -167,6 +182,12 @@
       <div class="note"><p>A notes app where any file you drop in becomes a note: PDFs, Word files, slides, photos. Rust, with no browser inside, so an early version needed 11 MB of memory for a short note where Markpad needed 195. Not public yet.</p></div>
     </article>
 
+    <article class="app dark" id="tombolo" style="--bg:#40d0c2">
+      <h3 style="font-stretch:112%">Tombolo</h3>
+      <div class="win"><img loading="lazy" src="assets/shots/tombolo.webp" width="836" height="560" alt="Tombolo opened as a bucket holding a link, a text, a PDF and a picture"><img class="second" loading="lazy" src="assets/shots/tombolo-message.webp" width="836" height="238" alt="A message shown in the island with a green glow"></div>
+      <div class="note"><p>A dynamic island for Windows, in Rust. The pill at the top of the screen opens for messages, music, calls and timers. Drop files on it to keep them, or send them to your phone with a QR code. The installer isn't signed yet, so Windows warns you first.</p><p class="links"><a href="https://github.com/Malik-Zain-555/tombolo/releases/latest">Download Tombolo</a><a href="https://github.com/Malik-Zain-555/tombolo">Code</a></p></div>
+    </article>
+
     <article class="app dark" id="halka" style="--bg:#eee7da">
       <h3 style="font-stretch:150%">Halka</h3>
       <div class="win"><img loading="lazy" src="assets/shots/halka.webp" width="1275" height="768" alt="Halka's empty new tab, with its tabs in a thin bar on the left"></div>
@@ -181,8 +202,8 @@
 
     <article class="app light" id="peregrine" style="--bg:#a50d1b">
       <h3 style="font-stretch:100%">Peregrine</h3>
-      <div class="win"><img loading="lazy" src="assets/shots/peregrine.webp" width="810" height="537" alt="Peregrine's search box with suggested apps and commands"></div>
-      <div class="note"><p>Press Alt and Space, type, and open anything: apps, clipboard history, sums. In my tests it filters 10,000 items in about 1 millisecond. Rust, still in progress and private for now. This page has a small version: press Ctrl and K.</p></div>
+      <div class="win"><img loading="lazy" src="assets/shots/peregrine.webp" width="810" height="537" alt="An earlier Peregrine window with suggested apps and commands"><img class="second" loading="lazy" src="assets/shots/peregrine-bar.webp" width="713" height="106" alt="Peregrine's new search field with four round buttons"></div>
+      <div class="note"><p>Press Alt and Space, type, and open anything: apps, clipboard history, sums. In my tests it filters 10,000 items in about 1 millisecond. New in 0.7: a search field with round buttons that unfolds as you type. The installer isn't signed yet, so Windows warns you first. This page has a small version: press Ctrl and K.</p><p class="links"><a href="https://github.com/Malik-Zain-555/peregrine-releases/releases/latest/download/PeregrineApp-win-Setup.exe">Download for Windows</a><a href="https://github.com/Malik-Zain-555/peregrine-releases">What it does</a></p></div>
     </article>
 
   </div>
@@ -260,8 +281,7 @@
 
 <section class="scene dark games" id="games" data-shape="frog" data-color="#6fd0ff" style="--world:#6fd0ff">
   <div class="hold">
-    <h2>I'm learning to make games in Unity</h2>
-    
+    <h2>I learned games in Unity, then built a big one in Godot</h2>
     <div class="pairs">
       <article id="gp-project"><h3>GP Project</h3><p>A 2D platformer, my semester project. Two levels, hopping frogs, eagles that patrol until they spot you, spikes, a health bar, and menus. All in C#.</p><p class="links"><a href="https://github.com/Malik-Zain-555/GP-Project">Code</a></p></article>
       <article id="unity-essentials"><h3>Unity Essentials</h3><p>Unity's own beginner course, scene by scene: a 3D kids' room, sound in a kitchen, scripts in a living room, and a small 2D game.</p><p class="links"><a href="https://github.com/Malik-Zain-555/Unity-Essentials">Code</a></p></article>
@@ -270,7 +290,18 @@
   </div>
 </section>
 
-<section class="scene light " id="uni" data-shape="cap" data-color="#0b7a5b" data-joins style="--world:#0b7a5b">
+<div class="sheet game light" id="chakkar">
+  <article class="fyp">
+    <div class="shot tilt"><img loading="lazy" src="assets/shots/chakkar.webp" width="1600" height="900" alt="Driving a red car through snowy Hunza in Chakkar, with a van coming the other way"></div>
+    <div class="words"><h3>Chakkar</h3><div><p>An open-world crime story. Your father dies owing the brick kiln, and now it owns you. Twenty missions go from Chakwal to Lahore, Karachi, Dubai, London and Tokyo, and back up to Hunza.</p><p>It has 39 cars, bikes and trucks, weather that differs in every place, and spoken scenes in Urdu and four other languages. Godot and C++, with a map from real street data. The car models, people and sounds are other artists' work, credited in the game.</p><p class="links"><a href="https://github.com/Malik-Zain-555/Chakkar-Game">Code</a><a href="https://github.com/Malik-Zain-555/Chakkar-Game/blob/HEAD/CREDITS.md">Credits</a></p></div></div>
+  </article>
+  <div class="duo">
+    <figure><img loading="lazy" src="assets/shots/chakkar-islamabad.webp" width="1200" height="676" alt="Islamabad in the morning, with a decorated truck on the other side of the road"><figcaption>Islamabad, nine in the morning</figcaption></figure>
+    <figure><img loading="lazy" src="assets/shots/chakkar-tokyo.webp" width="1200" height="676" alt="Tokyo at night, with lit windows and a crossing"><figcaption>Tokyo, half past eight at night</figcaption></figure>
+  </div>
+</div>
+
+<section class="scene light " id="uni" data-shape="cap" data-color="#0b7a5b" style="--world:#0b7a5b">
   <div class="hold">
     <h2>A course sticks when I build something real for it</h2>
     <p class="say">What I made for university, course by course.</p>
@@ -298,7 +329,7 @@
     <h2>I've built with AI since it came out</h2>
     <p>I bring the idea and decide what it should do. AI helps me write the code. Then I test it, measure it, and keep going until it's something I'd use.</p>
   </header>
-  <p class="names"><a href="#kinoro">Kinoro</a> <a href="#swoop">Swoop</a> <a href="#plume">Plume</a> <a href="#halka">Halka</a> <a href="#peregrine">Peregrine</a> <a href="#blipwire">Blipwire</a> <a href="#everything">Everything</a> <a href="#inventoryos">InventoryOS</a> <a href="#nova">Nova Launcher</a> <a href="#hisaab">Hisaab</a></p>
+  <p class="names"><a href="#kinoro">Kinoro</a> <a href="#swoop">Swoop</a> <a href="#plume">Plume</a> <a href="#tombolo">Tombolo</a> <a href="#chakkar">Chakkar</a> <a href="#halka">Halka</a> <a href="#peregrine">Peregrine</a> <a href="#blipwire">Blipwire</a> <a href="#everything">Everything</a> <a href="#inventoryos">InventoryOS</a> <a href="#nova">Nova Launcher</a> <a href="#hisaab">Hisaab</a></p>
   <article class="fyp" id="inventoryos">
     <div class="shot tilt"><img loading="lazy" src="assets/shots/inventoryos.webp" width="2880" height="1848" alt="InventoryOS dashboard with stock alerts and products about to expire"></div>
     <div class="words"><h3>InventoryOS</h3><div><p>Stock and sales for shops: barcodes, a till, reports, several stores. It keeps working without internet and catches up later. NestJS and PostgreSQL behind a phone app and a desktop app.</p><p class="links"><a href="https://github.com/Malik-Zain-555/InventoryOS_POS-System">Code</a></p></div></div>

@@ -69,7 +69,7 @@
     else if (rail && el.matches(".app")) to = rail.start + (Math.min(el.offsetLeft, rail.far()) / rail.far()) * (rail.end - rail.start);
     else {
       to = el.getBoundingClientRect().top + scrollY;
-      if (!el.matches(".scene, .anchor, .about")) to -= 110;
+      if (!el.matches(".scene, .anchor, .about, .fresh, .game")) to -= 110;
     }
     if (lenis) lenis.scrollTo(to, now ? { immediate: true, force: true } : { duration: gsap.utils.clamp(1, 2.4, Math.abs(to - scrollY) / 5000), force: true });
     else scrollTo(0, to);

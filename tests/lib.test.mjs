@@ -56,7 +56,7 @@ test("search: names first, all words needed, nothing for an empty box", () => {
 
 test("no private project is in the list", () => {
   const names = globalThis.PROJECTS.map((p) => p.name.toLowerCase());
-  for (const n of ["peregrine", "blipwire", "kinoro-code"]) assert.ok(!names.includes(n));
+  for (const n of ["peregrine", "blipwire", "kinoro-code", "comphawk"]) assert.ok(!names.includes(n));
   assert.ok(names.length > 60);
 });
 

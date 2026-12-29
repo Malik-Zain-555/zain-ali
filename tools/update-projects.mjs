@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 import { writeFileSync } from "node:fs";
 
 const USER = "Malik-Zain-555";
-const HIDDEN = new Set([USER, `${USER}.github.io`]);
+const HIDDEN = new Set([USER, `${USER}.github.io`, "register", "peregrine-releases"]);
 // These addresses answer, but show an API message or a sign-in page instead of the app.
 const NOT_A_DEMO = new Set(["Habit-Tracker", "Hisaab"]);
 
@@ -12,8 +12,8 @@ const ALWAYS = new Set(["churn-prediction-pipeline"]);
 
 const GROUPS = {
   "AI and Python": "Zocker Python_Internship_HexSoftwares Python-Projects Vgsales-Exploratory-Analysis EDA-Titanic EDA-Heart_Disease Assignments-FlyRank churn-prediction-pipeline resume-category-classifier fake_news_style_detector sahi-daam-fair-price-detector",
-  "Rust apps": "kinoro swoop halka",
-  "Games and mobile": "Bubble-Game Flutter-Lab Unity-Essentials FlutterWithGambe Last-Walker Todo-Flutter Challenges-Flutter GP-Assignment-01 GP-Project Everything Habit-Tracker",
+  "Rust apps": "kinoro swoop halka tombolo",
+  "Games and mobile": "Bubble-Game Flutter-Lab Unity-Essentials FlutterWithGambe Last-Walker Todo-Flutter Challenges-Flutter GP-Assignment-01 GP-Project Everything Habit-Tracker Chakkar-Game",
   University: "RestaurantManagementSystem Cpp-DSA-LabTask-Sems-3 LMS Huffman-Compression ATM COAL-LabTask-Sems-3 Analysis-of-Algorithm CA-Lab-Tasks Git-Class MUDABBIR SecureStego Riphah-DDB_ADBMS-Project",
 };
 const groupOf = {};

@@ -1,5 +1,15 @@
 globalThis.PROJECTS=[
  {
+  "name": "Chakkar-Game",
+  "about": "Gta Style game with darkest story, based in pakistan cites.",
+  "lang": "GDScript",
+  "group": "Games and mobile",
+  "date": "2026-12",
+  "fork": false,
+  "url": "https://github.com/Malik-Zain-555/Chakkar-Game",
+  "demo": ""
+ },
+ {
   "name": "halka",
   "about": "A light web browser for Windows: Rust around WebView2, with few tabs kept in memory, ad blocking and a sidebar.",
   "lang": "Rust",
@@ -38,6 +48,26 @@ globalThis.PROJECTS=[
   "fork": false,
   "url": "https://github.com/Malik-Zain-555/swoop",
   "demo": "https://malik-zain-555.github.io/swoop/"
+ },
+ {
+  "name": "tombolo",
+  "about": "A dynamic island for Windows, in Rust",
+  "lang": "Rust",
+  "group": "Rust apps",
+  "date": "2026-12",
+  "fork": false,
+  "url": "https://github.com/Malik-Zain-555/tombolo",
+  "demo": ""
+ },
+ {
+  "name": "zain-ali",
+  "about": "Zain Ali: portfolio website",
+  "lang": "JavaScript",
+  "group": "Web",
+  "date": "2026-12",
+  "fork": false,
+  "url": "https://github.com/Malik-Zain-555/zain-ali",
+  "demo": "https://zikakito.is-a.dev"
  },
  {
   "name": "SecureStego",
